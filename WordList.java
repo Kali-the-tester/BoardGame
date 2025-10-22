@@ -2,7 +2,7 @@ import java.util.Random;
 
 public class WordList{
     private static final String[] WORDS = {
-        "JAVA", "PYTHON", "COMPUTER", "PROGRAM", "HANGMAN", "CODE", "KALIKDAN"
+        "JAVA", "PYTHON", "COMPUTER", "PROGRAM", "HANGMAN", "CODE", "KALKIDAN"
 
     };
 

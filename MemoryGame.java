@@ -59,8 +59,9 @@ public class MemoryGame {
         while (matchesFound < (SIZE * SIZE) / 2) {
             displayBoard();
 
-            System.out.print("Enter first card to flip (row and column): ");
+            System.out.print("Enter row 0-3: ");
             int row1 = scanner.nextInt();
+            System.out.print("Enter column 0-3: ");
             int col1 = scanner.nextInt();
 
             if(row1 < 0 || row1 >= SIZE || col1 < 0 || col1 >= SIZE || revealed[row1][col1]){
@@ -69,12 +70,12 @@ public class MemoryGame {
 
             }
 
-
             revealed[row1][col1] = true;
             displayBoard();
 
-            System.out.print("Enter second card to flip (row and column): ");
+            System.out.print("Enter row 0-3: ");
             int row2 = scanner.nextInt();
+            System.out.print("Enter column 0-3: ");
             int col2 = scanner.nextInt();
             revealed[row2][col2] = true;
             displayBoard();
@@ -93,8 +94,5 @@ public class MemoryGame {
         
     }
     
-    
-
-
     
 }
